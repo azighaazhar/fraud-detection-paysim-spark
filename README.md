@@ -36,7 +36,7 @@ Metrik pada data test (15% data, 1.219 fraud). Model dan threshold dipilih di da
 | C saldo awal | Random Forest | 0,998 | 0,999 | 0,999 | 0,997 | 0,998 |
 | B saldo | Random Forest | 0,998 | 0,999 | 1,000 | 0,997 | 0,998 |
 
-GBT adalah model terbaik pada skenario utama. Riwayat akun tujuan menaikkan AUC-PR GBT dari 0,34 menjadi 0,45. Skenario C dan B hampir sempurna. Pembuat dataset melarang kolom saldo dipakai karena transaksi fraud dibatalkan, dan sebaran saldo pada data normal tampak tidak wajar. Karena itu C dan B hanya pembanding untuk menunjukkan efek kolom saldo, bukan hasil utama. Tebakan acak memiliki AUC-PR sekitar 0,003. Hasil lengkap ada di notebook dan laporan PDF.
+GBT adalah model terbaik pada skenario utama. Riwayat akun tujuan menaikkan AUC-PR GBT dari 0,34 menjadi 0,45. Skenario C dan B hampir sempurna. Pembuat dataset melarang kolom saldo dipakai karena transaksi fraud dibatalkan, dan sebaran saldo pada data normal tampak tidak wajar. Karena itu C dan B hanya pembanding untuk menunjukkan efek kolom saldo, bukan hasil utama. Tebakan acak memiliki AUC-PR sekitar 0,003. Hasil lengkap ada di notebook dan laporan.
 
 ## Dataset
 
@@ -155,7 +155,3 @@ Grafik disimpan otomatis ke `reports/figures/`.
 - Pembagian data acak berstrata tidak menguji pergeseran pola dari waktu ke waktu.
 - `requirements.txt` dibuat dari satu lingkungan macOS. Versi paket mungkin perlu disesuaikan bila pemasangan gagal di sistem lain.
 - Java harus terpasang terlebih dahulu. Versi yang diuji adalah Java 25.
-
-## Penggunaan AI generatif
-
-Claude (Anthropic) dipakai sebagai alat bantu diskusi, peninjauan, dan penulisan kode. Seluruh kode dijalankan dan hasilnya diverifikasi oleh penulis.
